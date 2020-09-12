@@ -60,7 +60,7 @@ As a result, the filtered signal isn't something that we wanted. This is because
 
 ```python
 from torchsignal.datasets.generate import generate_signal
-from torchsignal.preprocessing.bandpass.butterworth import butter_bandpass_filter_signal_1d
+torchsignal.filter.butterworth import butter_bandpass_filter_signal_1d
 from numpy import dot
 from numpy.linalg import norm
 
